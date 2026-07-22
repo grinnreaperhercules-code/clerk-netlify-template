@@ -2,6 +2,7 @@ import '/styles/globals.css'
 import { ClerkProvider } from '@clerk/nextjs'
 import Head from 'next/head'
 import Header from '../components/Header'
+import { SpeedInsights } from '@vercel/speed-insights/react'
 
 const MyApp = ({ Component, pageProps }) => {
   return (
@@ -17,6 +18,7 @@ const MyApp = ({ Component, pageProps }) => {
         </Head>
         <Header />
         <Component {...pageProps} />
+        <SpeedInsights />
       </div>
     </ClerkProvider>
   )
